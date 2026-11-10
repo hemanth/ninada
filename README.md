@@ -94,9 +94,22 @@ Trains all 24 native `24 kHz` Male/Female studio VITS specialists across 12 lang
 
 ## Links
 
+- [Paper (`arXiv:2611.10035`)](https://arxiv.org/abs/2611.10035)
 - [In-Browser Voice Studio](https://hemanth.github.io/ninada/)
 - [Hugging Face Model (`gnumanth/ninada`)](https://huggingface.co/gnumanth/ninada)
 - [Hugging Face Dataset (`gnumanth/ninada-sanskrit-indic`)](https://huggingface.co/datasets/gnumanth/ninada-sanskrit-indic)
+
+## Citation
+
+```bibtex
+@article{hm2026ninada,
+  title   = {Ninada: Sub-Clause Split-Graph VITS Streaming and Capability-Routed 24 kHz Speech Synthesis Across Twelve Scripts},
+  author  = {HM, Hemanth},
+  journal = {arXiv preprint arXiv:2611.10035},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2611.10035}
+}
+```
 
 ## License
 

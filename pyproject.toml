@@ -16,6 +16,7 @@ dependencies = []
 
 [project.urls]
 Homepage = "https://hemanth.github.io/ninada/"
+Paper = "https://arxiv.org/abs/2611.10035"
 Repository = "https://github.com/hemanth/ninada"
 Model = "https://huggingface.co/gnumanth/ninada"
 Dataset = "https://huggingface.co/datasets/gnumanth/ninada-sanskrit-indic"
