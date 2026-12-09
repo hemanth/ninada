@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Ninada in your research or software, please cite the arXiv paper below."
+type: software
+title: "Ninada: Sub-Clause Split-Graph VITS Streaming and Capability-Routed 24 kHz Speech Synthesis Across Twelve Scripts"
+authors:
+  - family-names: "HM"
+    given-names: "Hemanth"
+repository-code: "https://github.com/hemanth/ninada"
+url: "https://arxiv.org/abs/2611.10035"
+date-released: "2026-11-05"
+preferred-citation:
+  type: article
+  title: "Ninada: Sub-Clause Split-Graph VITS Streaming and Capability-Routed 24 kHz Speech Synthesis Across Twelve Scripts"
+  authors:
+    - family-names: "HM"
+      given-names: "Hemanth"
+  year: 2026
+  journal: "arXiv preprint arXiv:2611.10035"
+  doi: "10.48550/arXiv.2611.10035"
+  url: "https://arxiv.org/abs/2611.10035"
