@@ -5,6 +5,7 @@ title: "Ninada: Sub-Clause Split-Graph VITS Streaming and Capability-Routed 24 k
 authors:
   - family-names: "HM"
     given-names: "Hemanth"
+    orcid: "https://orcid.org/0009-0003-9848-1155"
 repository-code: "https://github.com/hemanth/ninada"
 url: "https://arxiv.org/abs/2611.10035"
 date-released: "2026-11-05"
@@ -14,6 +15,7 @@ preferred-citation:
   authors:
     - family-names: "HM"
       given-names: "Hemanth"
+      orcid: "https://orcid.org/0009-0003-9848-1155"
   year: 2026
   journal: "arXiv preprint arXiv:2611.10035"
   doi: "10.48550/arXiv.2611.10035"
