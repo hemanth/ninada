@@ -188,18 +188,35 @@
 
     .masthead-badges {
       display: flex;
-      gap: 8px;
+      align-items: center;
+      gap: 6px 12px;
       flex-wrap: wrap;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .masthead-badges a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .masthead-badges a:hover {
+      color: var(--signal);
     }
 
     .pill-stat {
       font-family: var(--mono);
-      font-size: 11.5px;
-      padding: 6px 10px;
-      border: 1px solid var(--line);
-      background: var(--card);
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .pill-stat.is-alert {
+      padding: 3px 8px;
+      border: 1px solid var(--signal);
       border-radius: 4px;
-      color: var(--ink);
+      color: var(--signal);
     }
 
     .loader-bar {
@@ -1083,7 +1100,7 @@
         </div>
         <h1>Ninada<span class="title-dev" id="devTitle"></span></h1>
         <p class="subtitle">
-          In-browser 24 kHz text to speech for Classical Sanskrit, Indian English, and ten Indian languages, running privately on your device in WebAssembly, Node.js, and Python with offline caching.
+          24 kHz neural text to speech for Sanskrit, Indian English, and 10 Indian languages. Runs locally in your browser with offline cache.
         </p>
         <div class="install-strip" aria-label="Package install commands">
           <div class="install-pill">
@@ -1103,13 +1120,11 @@
         </div>
       </div>
       <div class="masthead-badges">
-        <span class="pill-stat">24 KHZ STUDIO VOICE</span>
-        <span class="pill-stat">12 LANGUAGES · 24 VOICES</span>
-        <span class="pill-stat">INSTANT STREAMING</span>
-        <span class="pill-stat">OFFLINE CACHE</span>
-        <a class="pill-stat" href="https://arxiv.org/abs/2611.10035" target="_blank" rel="noopener" style="text-decoration:none;">ARXIV PAPER</a>
-        <a class="pill-stat" href="https://huggingface.co/gnumanth/ninada" target="_blank" rel="noopener" style="text-decoration:none;">HF MODEL</a>
-        <a class="pill-stat" href="https://github.com/hemanth/ninada" target="_blank" rel="noopener" style="text-decoration:none;">GITHUB</a>
+        <span>24 kHz · 12 languages · 24 voices</span>
+        <span aria-hidden="true">·</span>
+        <a href="https://arxiv.org/abs/2611.10035" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://huggingface.co/gnumanth/ninada" target="_blank" rel="noopener">Hugging Face</a>
+        <a href="https://github.com/hemanth/ninada" target="_blank" rel="noopener">GitHub</a>
       </div>
     </header>
 
@@ -1126,7 +1141,7 @@
     <main id="studioMain" class="studio-grid studio-locked" aria-busy="true">
       <section class="panel">
         <div class="panel-header">
-          <h2 class="panel-title">01 / Script &amp; Streaming Utterance Input</h2>
+          <h2 class="panel-title">01 / Input</h2>
           <span id="detectedBadge" class="pill-stat">SCRIPT: LATIN · EN</span>
         </div>
 
@@ -1220,7 +1235,7 @@
 
       <section class="panel">
         <div class="panel-header">
-          <h2 class="panel-title">02 / Streaming Waveform &amp; Telemetry</h2>
+          <h2 class="panel-title">02 / Waveform &amp; Telemetry</h2>
           <span id="activeTierBadge" class="pill-stat">INITIALIZING</span>
         </div>
 
@@ -1262,7 +1277,7 @@
 
     <section class="panel code-showcase" aria-label="Ninada Streaming SDK and CLI Code">
       <div class="panel-header">
-        <h2 class="panel-title">04 / Developer SDK &amp; CLI: Syntax-Highlighted Recipes</h2>
+        <h2 class="panel-title">04 / SDK &amp; CLI</h2>
         <span id="sdkLangBadge" class="pill-stat">SDK SYNC · EN · STUDIO MALE</span>
       </div>
 
@@ -1302,8 +1317,8 @@
     <section class="lower-grid">
       <div class="panel">
         <div class="panel-header">
-          <h2 class="panel-title">05 / Streaming Architecture Blueprint</h2>
-          <span class="pill-stat">24 KHZ NATIVE STUDIO VITS · 24 SPECIALISTS</span>
+          <h2 class="panel-title">05 / Architecture</h2>
+          <span class="pill-stat">24 kHz VITS · 24 specialists</span>
         </div>
         <img src="./flow-diagram.svg" alt="Ninada Streaming Pan-Indic Neural TTS Architecture Diagram" class="blueprint-img" />
       </div>
